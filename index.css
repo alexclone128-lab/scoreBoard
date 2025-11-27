@@ -1,0 +1,41 @@
+body {
+    background-color: #1B244A;
+    justify-content: center;
+    align-items: center;
+}
+
+h3 {
+    color: white;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+h1{
+    height: 120px;
+    font-size: 90px;
+    vertical-align: middle;
+    text-align: center;
+    background: black;                                                                     font-family:'Cursed Timer ULiL', sans-serif;
+    color: #F94F6D;
+}
+button{
+    background: inherit;
+    padding: 8px;
+    border: 1px solid #9AABD8;
+    border-radius: 3px;
+    font-family:'Cursed Timer ULiL', sans-serif;
+    color: #9AABD8;                                           ;
+}
+
+#new-gamebtn{
+    display: block;
+    text-align: center;
+    margin:30px auto;
+    padding: 8px;
+}
+
+#new-game-section {
+    
+}
